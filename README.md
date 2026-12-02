@@ -11,8 +11,8 @@
 
 ## Supported tags and respective `Dockerfile` links
 
-- [`1.0.0-ktools-4.5.1-debian`, `1.0.0-ktools-4.5.1`, `1.0.0`, `debian`, `latest`](https://github.com/dstmodders/docker-klei-tools/blob/54be6a2e256c7c68340b6e8bdb1e796bbec1eb9d/latest/debian/Dockerfile)
-- [`official-ktools-4.4.0-debian`, `official-ktools-4.4.0`, `official-debian`, `official-latest`, `official`](https://github.com/dstmodders/docker-klei-tools/blob/54be6a2e256c7c68340b6e8bdb1e796bbec1eb9d/official/debian/Dockerfile)
+- [`1.0.0-ktools-4.5.1-debian`, `1.0.0-ktools-4.5.1`, `1.0.0`, `debian`, `latest`](https://github.com/dstmodders/docker-klei-tools/blob/2ec657c878cb6e45ee039a3f2532b982d271cdd9/latest/debian/Dockerfile)
+- [`official-ktools-4.4.0-debian`, `official-ktools-4.4.0`, `official-debian`, `official-latest`, `official`](https://github.com/dstmodders/docker-klei-tools/blob/2ec657c878cb6e45ee039a3f2532b982d271cdd9/official/debian/Dockerfile)
 
 ## Overview
 
@@ -79,7 +79,7 @@ PS:\> docker run --rm -v "$($Env:DST_DIR):/opt/dont_starve/" dstmodders/klei-too
 | Name                      | Value                                    | Description                    |
 | ------------------------- | ---------------------------------------- | ------------------------------ |
 | `DS` or `DST`             | `/opt/dont_starve`                       | Game directory path            |
-| `IMAGEMAGICK_VERSION`     | `7.1.1-41`                               | [ImageMagick] version          |
+| `IMAGEMAGICK_VERSION`     | `7.1.1-43`                               | [ImageMagick] version          |
 | `KLEI_TOOLS_AUTOCOMPILER` | `/opt/klei-tools/mod_tools/autocompiler` | [klei-tools/autocompiler] path |
 | `KLEI_TOOLS_PNG`          | `/opt/klei-tools/mod_tools/png`          | [klei-tools/png] path          |
 | `KLEI_TOOLS_SCML`         | `/opt/klei-tools/mod_tools/scml`         | [klei-tools/scml] path         |
