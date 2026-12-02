@@ -17,12 +17,12 @@ RUN rm -rf /data/ \
   && sed -i 's/ktools/klei-tools/g' /etc/passwd /etc/group \
   && apt-get update \
   && apt-get install -y --no-install-recommends \
-    build-essential='12.9' \
-    ca-certificates='20250419~deb12u2' \
-    unzip='6.0-28+deb12u1' \
-    wget='1.21.3-1+deb12u1' \
+    build-essential='12.12' \
+    ca-certificates='20250419+deb13u1' \
+    unzip='6.0-29+deb13u1' \
+    wget='1.25.0-2' \
   && if [ "${TARGETPLATFORM}" = 'linux/386' ]; then \
-    apt-get install -y --no-install-recommends gcc-multilib='4:12.2.0-3'; \
+    apt-get install -y --no-install-recommends gcc-multilib='4:14.2.0-1'; \
   fi \
   # openssl
   && wget -q "https://www.openssl.org/source/openssl-${OPENSSL_VERSION}.tar.gz" \
@@ -88,10 +88,10 @@ ENV PATH="${PATH}:/opt/klei-tools/mod_tools"
 # hadolint ignore=DL3003
 RUN apt-get update \
   && apt-get install -y --no-install-recommends \
-    build-essential='12.9' \
-    ca-certificates='20250419~deb12u2' \
-    premake4='4.3+repack1-2+b1' \
-    wget='1.21.3-1+deb12u1' \
+    build-essential='12.12' \
+    ca-certificates='20250419+deb13u1' \
+    premake4='4.3+repack1-2+b2' \
+    wget='1.25.0-2' \
   # klei-tools
   && wget -q "https://github.com/dstmodders/klei-tools/archive/refs/tags/v${KLEI_TOOLS_VERSION}.tar.gz" \
   && tar xzf "v${KLEI_TOOLS_VERSION}.tar.gz" \
