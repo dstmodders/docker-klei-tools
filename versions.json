@@ -2,7 +2,7 @@
   "latest": [
     {
       "version": "1.0.0",
-      "imagemagick_version": "7.1.2-24",
+      "imagemagick_version": "7.1.2-25",
       "ktools_version": "4.5.1",
       "latest": true
     }
